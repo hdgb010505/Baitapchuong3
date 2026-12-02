@@ -93,6 +93,6 @@ def page_not_found(e):
         return jsonify({"error": "Resource not found"}), 404
     return render_template("404.html", message="Trang bạn tìm kiếm không tồn tại."), 404
 
-# Quan trọng: Đoạn này để giữ ứng dụng luôn chạy
+
 if __name__ == "__main__":
     app.run(debug=True)
